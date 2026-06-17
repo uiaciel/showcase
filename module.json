@@ -1,0 +1,7 @@
+{
+    "name": "Showcase",
+    "slug": "Showcase",
+    "provider": "Uiaciel\\Showcase\\ShowcaseServiceProvider",
+    "version": "1.0.0",
+    "description": "Showcase website module"
+}

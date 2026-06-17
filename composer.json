@@ -1,0 +1,25 @@
+{
+    "name": "uiaciel/showcase",
+    "description": "Showcase module for SuryaCMS",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Uiaciel\\Showcase\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0",
+        "uiaciel/suryacms": "^2.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Uiaciel\\Showcase\\ShowcaseServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
